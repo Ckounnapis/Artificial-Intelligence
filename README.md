@@ -172,9 +172,7 @@ This project demonstrates:
 
 ## 👥 Authors
 
-* Χαράλαμπος Κουνναπης (AM: 5401)
-* Στέλιος Σάββα (AM: 5404)
-* Ιωάννης Ραφαήλ Τορναρίτης (AM: 5405)
+* Charalampos Kounnapis
 
 ---
 
